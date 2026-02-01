@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Scottish Pavilion Menu</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+body {
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#f5f8fc;
+  color:#1a1a1a;
+}
+
+.header {
+  background:#1f4fa3;
+  color:white;
+  padding:40px 20px;
+  text-align:center;
+  background-image: linear-gradient(rgba(31,79,163,.9), rgba(31,79,163,.9)),
+    url('https://upload.wikimedia.org/wikipedia/commons/1/10/Flag_of_Scotland.svg');
+  background-size: cover;
+}
+
+.title {
+  font-size:28px;
+  font-weight:bold;
+}
+
+.subtitle {
+  margin-top:8px;
+  font-size:16px;
+}
+
+.container {
+  padding:20px;
+  max-width:600px;
+  margin:auto;
+}
+
+.button {
+  display:block;
+  background:white;
+  padding:18px;
+  margin:14px 0;
+  border-radius:12px;
+  text-decoration:none;
+  color:#1a1a1a;
+  font-size:18px;
+  box-shadow:0 4px 10px rgba(0,0,0,.08);
+  border-left:6px solid #1f4fa3;
+}
+
+.button:hover {
+  background:#eef3ff;
+}
+
+.section-title {
+  font-size:22px;
+  margin-top:30px;
+  border-bottom:3px solid #1f4fa3;
+  padding-bottom:6px;
+}
+
+.item {
+  display:flex;
+  justify-content:space-between;
+  padding:10px 0;
+  border-bottom:1px solid #ddd;
+}
+
+.back {
+  display:inline-block;
+  margin-top:20px;
+  color:#1f4fa3;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+.accent {
+  color:#1f4fa3;
+}
+
+.footer {
+  text-align:center;
+  margin-top:40px;
+  font-size:13px;
+  color:#666;
+}
+</style>
+</head>
+
+<body>
+
+<!-- LANDING PAGE -->
+<div id="home">
+  <div class="header">
+    <div class="title">Scottish Pavilion</div>
+    <div class="subtitle">Select Menu</div>
+  </div>
+
+  <div class="container">
+    <a class="button" href="#food" onclick="show('food')">
+      🍽️ Scottish Pavilion Food
+    </a>
+
+    <a class="button" href="#bar" onclick="show('bar')">
+      🥃 Scottish Pavilion Bar
+    </a>
+  </div>
+</div>
+
+
+<!-- FOOD MENU -->
+<div id="food" style="display:none">
+  <div class="header">
+    <div class="title">Scottish Pavilion Food</div>
+    <div class="subtitle">Thistle • Tartan • Tradition</div>
+  </div>
+
+  <div class="container">
+
+    <div class="section-title">🥧 Main Dishes</div>
+    <div class="item"><span>Haggis Plate</span><span>$</span></div>
+    <div class="item"><span>Scotch Pie</span><span>$</span></div>
+    <div class="item"><span>Bangers & Mash</span><span>$</span></div>
+
+    <div class="section-title">🥣 Sides</div>
+    <div class="item"><span>Neep & Tatties</span><span>$</span></div>
+    <div class="item"><span>Scottish Oatcakes</span><span>$</span></div>
+
+    <div class="section-title">🍰 Desserts</div>
+    <div class="item"><span>Cranachan</span><span>$</span></div>
+    <div class="item"><span>Shortbread</span><span>$</span></div>
+
+    <a class="back" onclick="show('home')">← Back to Menu Select</a>
+  </div>
+</div>
+
+
+<!-- BAR MENU -->
+<div id="bar" style="display:none">
+  <div class="header">
+    <div class="title">Scottish Pavilion Bar</div>
+    <div class="subtitle">Blue • White • Tartan Spirit</div>
+  </div>
+
+  <div class="container">
+
+    <div class="section-title">🍺 Lagers & Ales</div>
+    <div class="item"><span>Scottish Ale</span><span>$</span></div>
+    <div class="item"><span>Lager</span><span>$</span></div>
+
+    <div class="section-title">🍸 Specialty Drinks</div>
+    <div class="item"><span>Highland Spritz</span><span>$</span></div>
+    <div class="item"><span>Thistle Collins</span><span>$</span></div>
+
+    <div class="section-title">🎯 Shooters</div>
+    <div class="item"><span>Braveheart</span><span>$</span></div>
+    <div class="item"><span>Clan Shot</span><span>$</span></div>
+
+    <div class="section-title">🥃 Scotch</div>
+    <div class="item"><span>House Scotch</span><span>$</span></div>
+    <div class="item"><span>Premium Scotch</span><span>$</span></div>
+
+    <div class="section-title">🌿 Gin</div>
+    <div class="item"><span>Scottish Gin</span><span>$</span></div>
+
+    <a class="back" onclick="show('home')">← Back to Menu Select</a>
+  </div>
+</div>
+
+
+<div class="footer">
+Prices in CAD • Please drink responsibly
+</div>
+
+<script>
+function show(page) {
+  document.getElementById('home').style.display='none';
+  document.getElementById('food').style.display='none';
+  document.getElementById('bar').style.display='none';
+  document.getElementById(page).style.display='block';
+}
+</script>
+
+</body>
+</html>
